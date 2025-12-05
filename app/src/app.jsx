@@ -10,12 +10,12 @@ function App() {
   const [user, setUser] = useState(null);
 
   const products = [
-    { id: 'p1', name: 'glok carregada', price: 19.99, img: reactLogo },
-    { id: 'p2', name: 'agasalho', price: 14.5, img: viteLogo },
-    { id: 'p3', name: 'shorts', price: 4.99, img: reactLogo },
-    { id: 'p4', name: 'bomba nuclear', price: 9.5, img: viteLogo },
-    { id: 'p5', name: 'fuzil AK-47', price: 29.99, img: reactLogo },
-    { id: 'p6', name: 'colete a prova de balas', price: 24.99, img: viteLogo }
+    { id: 'p1', name: 'café', price: 19.99, },
+    { id: 'p2', name: 'arroz', price: 14.5,  },
+    { id: 'p3', name: 'feijão', price: 4.99,  },
+    { id: 'p4', name: 'miojo', price: 9.5, },
+    { id: 'p5', name: 'chocolate', price: 29.99,  },
+    { id: 'p6', name: 'salgadinho ruffles', price: 24.99,  }
   ];
 
   const [cart, setCart] = useState({}); // { productId: { ...product, qty } }
