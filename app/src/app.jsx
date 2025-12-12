@@ -5,17 +5,23 @@ import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.bundle.min.js';
 import Login from './login/login.jsx';
+import chocolate from './assets/chocolate.webp';
+import cafe from './assets/cafe.webp';
+import arroz from './assets/arroz.webp';
+import feijaum from './assets/feijaum.webp';
+import guarana from './assets/guarana.png';
+import rufs from './assets/rufs.webp'
 
 function App() {
   const [user, setUser] = useState(null);
 
   const products = [
-    { id: 'p1', name: 'café', price: 19.99, },
-    { id: 'p2', name: 'arroz', price: 14.5,  },
-    { id: 'p3', name: 'feijão', price: 4.99,  },
-    { id: 'p4', name: 'miojo', price: 9.5, },
-    { id: 'p5', name: 'chocolate', price: 29.99,  },
-    { id: 'p6', name: 'salgadinho ruffles', price: 24.99,  }
+    { id: 'p1', name: 'café', price: 19.99, img: cafe},
+    { id: 'p2', name: 'arroz', price: 14.5, img: arroz },
+    { id: 'p3', name: 'feijão', price: 4.99, img: feijaum },
+    { id: 'p4', name: 'guaraná', price: 9.5, img: guarana},
+    { id: 'p5', name: 'chocolate', price: 29.99, img: chocolate },
+    { id: 'p6', name: 'salgadinho ruffles', price: 24.99, img: rufs }
   ];
 
   const [cart, setCart] = useState({}); // { productId: { ...product, qty } }
@@ -55,7 +61,7 @@ function App() {
     <>
       <nav className="navbar navbar-expand-lg navbar-light bg-light">
         <div className="container-fluid">
-          <a className="navbar-brand" href="#">lojinha nada ilegal</a>
+          <a className="navbar-brand" href="#">projeto e-commerce</a>
 
           <button
             className="navbar-toggler"
@@ -125,26 +131,26 @@ function App() {
       <div id="heroCarousel" className="carousel slide container mt-4" data-bs-ride="carousel">
         <div className="carousel-inner rounded shadow-sm">
           <div className="carousel-item active">
-            <img src={reactLogo} className="d-block w-100" alt="Promo 1" style={{height:220, objectFit:'contain', background:'#fff'}} />
+            <img src className="d-block w-100" alt="Promo 1" style={{height:220, objectFit:'contain', background:'#fff'}} />
             <div className="carousel-caption d-none d-md-block text-dark">
-              <h5>Promoção 1</h5>
+              <h5>Promoção do dia</h5>
               <p>Desconto em itens selecionados.</p>
             </div>
           </div>
 
           <div className="carousel-item">
-            <img src={viteLogo} className="d-block w-100" alt="Promo 2" style={{height:220, objectFit:'contain', background:'#fff'}} />
+            <img src className="d-block w-100" alt="Promo 2" style={{height:220, objectFit:'contain', background:'#fff'}} />
             <div className="carousel-caption d-none d-md-block text-dark">
-              <h5>Promoção 2</h5>
-              <p>Frete grátis acima de R$100.</p>
+              <h5>Promoção da semana</h5>
+              <p>Frete grátis acima de R$50.</p>
             </div>
           </div>
 
           <div className="carousel-item">
             <img src={reactLogo} className="d-block w-100" alt="Promo 3" style={{height:220, objectFit:'contain', background:'#fff'}} />
             <div className="carousel-caption d-none d-md-block text-dark">
-              <h5>Promoção 3</h5>
-              <p>Lançamentos disponíveis.</p>
+              <h5>Promoção do mês</h5>
+              <p>guarana 500ml apenas por 9,50 reais .</p>
             </div>
           </div>
         </div>
