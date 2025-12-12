@@ -40,3 +40,30 @@
 .read-the-docs {
   color: #888;
 }
+
+body {
+  background: #f8fafc;
+}
+
+.card {
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px 0 rgba(0,0,0,0.07);
+  transition: transform 0.15s;
+}
+.card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 6px 24px 0 rgba(0,0,0,0.12);
+}
+
+.navbar {
+  border-radius: 0 0 1rem 1rem;
+  box-shadow: 0 2px 8px 0 rgba(0,0,0,0.06);
+}
+
+.btn-primary, .btn-success {
+  border-radius: 2rem;
+}
+
+.carousel-inner img {
+  border-radius: 1rem;
+}
